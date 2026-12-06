@@ -8,6 +8,8 @@ I'm currently learning Rust. Outside of code, I run Arch Linux and love to play 
 
 I'm open to freelance work. If you have a project in mind, mail me at `connect@codewithnihal.xyz`
 
+Visit My Portfolio: https://me.codewithnihal.xyz
+
 ---
 
 ## Languages
