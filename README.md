@@ -1,4 +1,4 @@
-# Hi, I'm Nihal
+# Hi, I'm Nihal | CodeWithNihal
 
 A developer from Pakistan. I've been curious about coding since 2020, learned the basics in 2025, and started building seriously in 2026.
 
