@@ -31,18 +31,24 @@ Visit My Portfolio: https://me.codewithnihal.xyz
 ---
 
 ## Featured Projects
+> ### Graphic Designer Portfolio
+> A clean portfolio design for graphic designers.
+>
+> `React` `Bootstrap` `AOS` `Vercel`
+>
+> [View Live →](https://gdp1.codewithnihal.xyz)
 
 > ### [BudgetBasics](https://github.com/codeewithnihal/budgetbasics.git)
 > Demystifying personal finance for students.
 >
-> `React` `Bootstrap` `Vercel`
+> `React` `AOS` `Bootstrap` `Vercel`
 >
 > [View Live →](https://budgetbasics.codewithnihal.xyz)
 
 > ### [Alberto Clocks](https://github.com/codeewithnihal/alberto-clocks.git)
 > A responsive luxury watch and clock storefront for Alberto Watch Company.
 >
-> `React` `Tailwind` `Vercel`
+> `React` `Tailwind` `Vercel` `AOS` `GSAP`
 >
 > [View Live →](https://alberto-clocks-eproject.codewithnihal.xyz)
 
